@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Dinámica</title>
+    <link rel="stylesheet" href="sytle.css">
+</head>
+<body>
+
+<div class="card">
+
+    <h1>Calculadora múltiple</h1>
+
+    <select id="opcion">
+        <option value="">-- Seleccione una opción --</option>
+        <option value="triangulo">Área del triángulo</option>
+        <option value="esfera">Volumen de la esfera</option>
+        <option value="cambio">Tipo de cambio</option>
+    </select>
+
+    <button onclick="cargar()">Cargar</button>
+    <button onclick="limpiar()">Limpiar</button>
+
+    <div id="contenido"></div>
+
+</div>
+
+<script src="srcipt.js"></script>
+
+</body>
+</html>
